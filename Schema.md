@@ -26,6 +26,7 @@
 |role| string | not null|
 | created_at | string | not null |
 | updated_at | string | not null |
+* comany_id references companies
 
 ## accounts
 
@@ -49,7 +50,7 @@
 | created_at | datetime | not null| 
 | updated_at | datetime | not null|
  
-
+* company_id references companies
 
 
 
