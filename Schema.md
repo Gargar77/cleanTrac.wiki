@@ -34,5 +34,27 @@
 |-------------|-----------|---------|
 | id | integer | not null |
 | company_id | integer | not null, foreign key |
+| address | string | not null, indexed |
+| primary_contact_name | string | not null, indexed |
+| primary_contact_phone | integer | not null|
+| monday_cleaning | boolean | not null | 
+| tuesday_cleaning | boolean | not null | 
+| wednesday_cleaning | boolean | not null | 
+| thursday_cleaning | boolean | not null | 
+| friday_cleaning | boolean | not null | 
+| saturday_cleaning | boolean | not null |
+| sunday_cleaning | boolean | not null | 
+| cleaning_timeframe_start | time | |
+| cleaning_timeframe_end | time ||
+| created_at | datetime | not null| 
+| updated_at | datetime | not null|
+ 
+
+
+
+
+
+
+
 
 
