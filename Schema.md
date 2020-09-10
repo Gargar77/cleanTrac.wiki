@@ -63,12 +63,21 @@
 | id | integer | not null, primary key | 
 | account_id | integer | not null, foreign key |
 | user_id | integer | not null, foreign_key |
+* this table is a joins table to track employees to a specific account
 * account_id references accounts
 * user_id references users
 
+## file_links
 
-
-
+***
+| column name | data type | details |
+|-------------|-----------|---------|
+| uploader_id | integer | not null |
+| account_id | integer | not null |
+| link | text | not null | 
+* this table handles uploaded content by user from a specific account
+* uploader_id references users
+* account_id references  accounts
 
 
 
