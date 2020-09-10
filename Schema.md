@@ -63,7 +63,7 @@
 | id | integer | not null, primary key | 
 | account_id | integer | not null, foreign key |
 | user_id | integer | not null, foreign_key |
-* this table is a joins table to track employees to a specific account
+* a joins table to track employees to a specific account
 * account_id references accounts
 * user_id references users
 
