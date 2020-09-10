@@ -20,6 +20,8 @@
 |-------------|-----------|---------|
 | id | integer | not null, primary key |
 |company_id | integer | not null, foreign key|
+| first_name | string | not null|
+| last_name | string | not null |
 | email | string | not null,indexed |
 | password_digest | string | not null|
 |session_token| string | not null, indexed |
@@ -35,6 +37,7 @@
 |-------------|-----------|---------|
 | id | integer | not null |
 | company_id | integer | not null, foreign key |
+| name | string | not null |
 | address | string | not null, indexed |
 | primary_contact_name | string | not null, indexed |
 | primary_contact_phone | integer | not null|
