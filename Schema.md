@@ -40,7 +40,7 @@
 | name | string | not null |
 | address | string | not null, indexed |
 | primary_contact_name | string | not null, indexed |
-| primary_contact_phone | integer | not null|
+| primary_contact_phone | string | not null|
 | monday_cleaning | boolean | not null | 
 | tuesday_cleaning | boolean | not null | 
 | wednesday_cleaning | boolean | not null | 
