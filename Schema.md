@@ -22,6 +22,7 @@
 |company_id | integer | not null, foreign key|
 | first_name | string | not null|
 | last_name | string | not null |
+| phone | string | not null |
 | email | string | not null,indexed |
 | password_digest | string | not null|
 |session_token| string | not null, indexed |
